@@ -1,0 +1,5 @@
+kafka-python==2.0.2
+scikit-learn==1.4.0
+numpy==1.26.3
+pandas==2.1.4
+elasticsearch==8.11.1
